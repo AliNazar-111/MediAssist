@@ -1,0 +1,10 @@
+config/secrets.php
+vendor/
+composer.lock
+.vscode/
+.idea/
+*.log
+backups/
+uploads/
+Thumbs.db
+.DS_Store
